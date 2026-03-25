@@ -336,20 +336,6 @@ double avg = bridge.total_wait / bridge.total_crossed;
 printf("Tiempo promedio de espera: %.2f s\n", avg);
 ```
 
----
-
-## Reglas del puente
-
-| Regla                         | Valor                |
-|-------------------------------|----------------------|
-| Capacidad máxima              | 4 estudiantes        |
-| Direcciones                   | Right (0) / Left (1) |
-| Solo una dirección a la vez   | ✓                    |
-| Tiempo de cruce               | 1 – 3 segundos       |
-| Tiempo de llegada aleatorio   | 0 – 5 segundos       |
-
----
-
 ## Compilar y ejecutar
 
 ```
